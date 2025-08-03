@@ -1,0 +1,146 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u0421#\\bd_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|e:\\\u0441#\\bd_1\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|solutionrelative:books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|e:\\\u0441#\\bd_1\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|solutionrelative:author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|e:\\\u0441#\\bd_1\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|solutionrelative:author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|e:\\\u0441#\\bd_1\\dbconection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|solutionrelative:dbconection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|E:\\\u0421#\\bd_1\\add_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|solutionrelative:add_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|e:\\\u0441#\\bd_1\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|solutionrelative:settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|E:\\\u0421#\\bd_1\\add_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E864C012-BE95-4D8A-8A17-52551BC4FC7D}|bd_1.csproj|solutionrelative:add_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Add_user.cs",
+              "DocumentMoniker": "E:\\\u0421#\\bd_1\\Add_user.cs",
+              "RelativeDocumentMoniker": "Add_user.cs",
+              "ToolTip": "E:\\\u0421#\\bd_1\\Add_user.cs",
+              "RelativeToolTip": "Add_user.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T05:08:08.529Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "books.cs",
+              "DocumentMoniker": "E:\\\u0421#\\bd_1\\books.cs",
+              "RelativeDocumentMoniker": "books.cs",
+              "ToolTip": "E:\\\u0421#\\bd_1\\books.cs",
+              "RelativeToolTip": "books.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAYwFEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T06:15:39.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DBConection.cs",
+              "DocumentMoniker": "E:\\\u0421#\\bd_1\\DBConection.cs",
+              "RelativeDocumentMoniker": "DBConection.cs",
+              "ToolTip": "E:\\\u0421#\\bd_1\\DBConection.cs",
+              "RelativeToolTip": "DBConection.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAADEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T06:14:00.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Author.cs",
+              "DocumentMoniker": "E:\\\u0421#\\bd_1\\Author.cs",
+              "RelativeDocumentMoniker": "Author.cs",
+              "ToolTip": "E:\\\u0421#\\bd_1\\Author.cs",
+              "RelativeToolTip": "Author.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T06:05:32.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Author.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "E:\\\u0421#\\bd_1\\Author.cs",
+              "RelativeDocumentMoniker": "Author.cs",
+              "ToolTip": "E:\\\u0421#\\bd_1\\Author.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Author.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T06:03:52.889Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "E:\\\u0421#\\bd_1\\Settings.cs",
+              "RelativeDocumentMoniker": "Settings.cs",
+              "ToolTip": "E:\\\u0421#\\bd_1\\Settings.cs",
+              "RelativeToolTip": "Settings.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAswIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T18:25:04.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Add_user.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "E:\\\u0421#\\bd_1\\Add_user.cs",
+              "RelativeDocumentMoniker": "Add_user.cs",
+              "ToolTip": "E:\\\u0421#\\bd_1\\Add_user.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Add_user.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T05:08:06.937Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

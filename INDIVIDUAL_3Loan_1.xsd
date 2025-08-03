@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="INDIVIDUAL_3Loan_1" targetNamespace="http://tempuri.org/INDIVIDUAL_3Loan_1.xsd" xmlns:mstns="http://tempuri.org/INDIVIDUAL_3Loan_1.xsd" xmlns="http://tempuri.org/INDIVIDUAL_3Loan_1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="INDIVIDUAL_3ConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="INDIVIDUAL_3ConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.bd_1.Properties.Settings.GlobalReference.Default.INDIVIDUAL_3ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="View_BookLoanStatsTableAdapter" GeneratorDataComponentClassName="View_BookLoanStatsTableAdapter" Name="View_BookLoanStats" UserDataComponentName="View_BookLoanStatsTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="INDIVIDUAL_3ConnectionString (Settings)" DbObjectName="INDIVIDUAL_3.dbo.View_BookLoanStats" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT BookID, Title, TimesLoaned FROM dbo.View_BookLoanStats</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="BookID" DataSetColumn="BookID" />
+              <Mapping SourceColumn="Title" DataSetColumn="Title" />
+              <Mapping SourceColumn="TimesLoaned" DataSetColumn="TimesLoaned" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="INDIVIDUAL_3Loan_1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_UserDSName="INDIVIDUAL_3Loan_1" msprop:Generator_DataSetName="INDIVIDUAL_3Loan_1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="View_BookLoanStats" msprop:Generator_RowEvHandlerName="View_BookLoanStatsRowChangeEventHandler" msprop:Generator_RowDeletedName="View_BookLoanStatsRowDeleted" msprop:Generator_RowDeletingName="View_BookLoanStatsRowDeleting" msprop:Generator_RowEvArgName="View_BookLoanStatsRowChangeEvent" msprop:Generator_TablePropName="View_BookLoanStats" msprop:Generator_RowChangedName="View_BookLoanStatsRowChanged" msprop:Generator_RowChangingName="View_BookLoanStatsRowChanging" msprop:Generator_TableClassName="View_BookLoanStatsDataTable" msprop:Generator_RowClassName="View_BookLoanStatsRow" msprop:Generator_TableVarName="tableView_BookLoanStats" msprop:Generator_UserTableName="View_BookLoanStats">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="BookID" msprop:Generator_ColumnPropNameInRow="BookID" msprop:Generator_ColumnPropNameInTable="BookIDColumn" msprop:Generator_ColumnVarNameInTable="columnBookID" msprop:Generator_UserColumnName="BookID" type="xs:int" />
+              <xs:element name="Title" msprop:Generator_ColumnPropNameInRow="Title" msprop:Generator_ColumnPropNameInTable="TitleColumn" msprop:Generator_ColumnVarNameInTable="columnTitle" msprop:Generator_UserColumnName="Title" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="150" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="TimesLoaned" msprop:Generator_ColumnPropNameInRow="TimesLoaned" msprop:Generator_ColumnPropNameInTable="TimesLoanedColumn" msprop:Generator_ColumnVarNameInTable="columnTimesLoaned" msprop:Generator_UserColumnName="TimesLoaned" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:View_BookLoanStats" />
+      <xs:field xpath="mstns:BookID" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

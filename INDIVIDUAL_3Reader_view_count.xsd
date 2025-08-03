@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="INDIVIDUAL_3Reader_view_count" targetNamespace="http://tempuri.org/INDIVIDUAL_3Reader_view_count.xsd" xmlns:mstns="http://tempuri.org/INDIVIDUAL_3Reader_view_count.xsd" xmlns="http://tempuri.org/INDIVIDUAL_3Reader_view_count.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="INDIVIDUAL_3ConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="INDIVIDUAL_3ConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.bd_1.Properties.Settings.GlobalReference.Default.INDIVIDUAL_3ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="View_ReaderBookCountTableAdapter" GeneratorDataComponentClassName="View_ReaderBookCountTableAdapter" Name="View_ReaderBookCount" UserDataComponentName="View_ReaderBookCountTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="INDIVIDUAL_3ConnectionString (Settings)" DbObjectName="INDIVIDUAL_3.dbo.View_ReaderBookCount" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT ReaderID, LastName, FirstName, Patronymic, BookCount FROM dbo.View_ReaderBookCount</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="ReaderID" DataSetColumn="ReaderID" />
+              <Mapping SourceColumn="LastName" DataSetColumn="LastName" />
+              <Mapping SourceColumn="FirstName" DataSetColumn="FirstName" />
+              <Mapping SourceColumn="Patronymic" DataSetColumn="Patronymic" />
+              <Mapping SourceColumn="BookCount" DataSetColumn="BookCount" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="INDIVIDUAL_3Reader_view_count" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_UserDSName="INDIVIDUAL_3Reader_view_count" msprop:Generator_DataSetName="INDIVIDUAL_3Reader_view_count">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="View_ReaderBookCount" msprop:Generator_RowEvHandlerName="View_ReaderBookCountRowChangeEventHandler" msprop:Generator_RowDeletedName="View_ReaderBookCountRowDeleted" msprop:Generator_RowDeletingName="View_ReaderBookCountRowDeleting" msprop:Generator_RowEvArgName="View_ReaderBookCountRowChangeEvent" msprop:Generator_TablePropName="View_ReaderBookCount" msprop:Generator_RowChangedName="View_ReaderBookCountRowChanged" msprop:Generator_RowChangingName="View_ReaderBookCountRowChanging" msprop:Generator_TableClassName="View_ReaderBookCountDataTable" msprop:Generator_RowClassName="View_ReaderBookCountRow" msprop:Generator_TableVarName="tableView_ReaderBookCount" msprop:Generator_UserTableName="View_ReaderBookCount">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ReaderID" msprop:Generator_ColumnPropNameInRow="ReaderID" msprop:Generator_ColumnPropNameInTable="ReaderIDColumn" msprop:Generator_ColumnVarNameInTable="columnReaderID" msprop:Generator_UserColumnName="ReaderID" type="xs:int" />
+              <xs:element name="LastName" msprop:Generator_ColumnPropNameInRow="LastName" msprop:Generator_ColumnPropNameInTable="LastNameColumn" msprop:Generator_ColumnVarNameInTable="columnLastName" msprop:Generator_UserColumnName="LastName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FirstName" msprop:Generator_ColumnPropNameInRow="FirstName" msprop:Generator_ColumnPropNameInTable="FirstNameColumn" msprop:Generator_ColumnVarNameInTable="columnFirstName" msprop:Generator_UserColumnName="FirstName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Patronymic" msprop:Generator_ColumnPropNameInRow="Patronymic" msprop:Generator_ColumnPropNameInTable="PatronymicColumn" msprop:Generator_ColumnVarNameInTable="columnPatronymic" msprop:Generator_UserColumnName="Patronymic" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BookCount" msprop:Generator_ColumnPropNameInRow="BookCount" msprop:Generator_ColumnPropNameInTable="BookCountColumn" msprop:Generator_ColumnVarNameInTable="columnBookCount" msprop:Generator_UserColumnName="BookCount" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:View_ReaderBookCount" />
+      <xs:field xpath="mstns:ReaderID" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

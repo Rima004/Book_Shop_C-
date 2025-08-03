@@ -1,0 +1,1940 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>bd_1</name>
+    </assembly>
+    <members>
+        <member name="F:bd_1.Add_last.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Add_last.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Add_last.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Add_loans.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Add_loans.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Add_loans.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Add_Publisher.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Add_Publisher.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Add_Publisher.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Add_user.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Add_user.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Add_user.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Authors.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Authors.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Authors.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Author_Add.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Author_Add.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Author_Add.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Books_Author.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Books_Author.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Books_Author.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Books_edit.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Books_edit.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Books_edit.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Books_Statitcs.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Books_Statitcs.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Books_Statitcs.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.delete_genre.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.delete_genre.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.delete_genre.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Delete_user.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Delete_user.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Delete_user.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Edit_Author.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Edit_Author.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Edit_Author.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.edit_genre.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.edit_genre.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.edit_genre.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Edit_Last.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Edit_Last.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Edit_Last.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Edit_loans.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Edit_loans.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Edit_loans.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Edit_Publisher.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Edit_Publisher.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Edit_Publisher.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Edit_reader.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Edit_reader.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Edit_reader.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Form_AddReader.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Form_AddReader.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Form_AddReader.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Form_Genre.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Form_Genre.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Form_Genre.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Form_Report.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Form_Report.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Form_Report.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Genre_add.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Genre_add.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Genre_add.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Help.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Help.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Help.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.help_login.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.help_login.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.help_login.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_1">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_1.AuthorGenreCountDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_1.AuthorGenreCountRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_1.AuthorGenreCountRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_1TableAdapters.AuthorGenreCountTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_1TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Author_1TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3Author_1,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Author_1TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3Author_1,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Author_1TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3Author_1,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Author_1TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Author_1TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3Author_1)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_1TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_1TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_2">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_2.View_AuthorInfoDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_2.View_AuthorInfoRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_2.View_AuthorInfoRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_2TableAdapters.View_AuthorInfoTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_2TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Author_2TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3Author_2,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Author_2TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3Author_2,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Author_2TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3Author_2,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Author_2TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Author_2TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3Author_2)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_2TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Author_2TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet.Readers_ViewDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet.Readers_ViewRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet.Readers_ViewRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSetTableAdapters.Readers_ViewTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSetTableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3DataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3DataSet,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3DataSet,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSetTableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3DataSet)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet1">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet1.View_table_PublishersDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet1.View_table_PublishersRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet1.View_table_PublishersRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet1TableAdapters.View_table_PublishersTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet1TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet1TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3DataSet1,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet1TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3DataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet1TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3DataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet1TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet1TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3DataSet1)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet1TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet1TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet2">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet2.View_Books_By_YearDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet2.View_Books_By_YearRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet2.View_Books_By_YearRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet2TableAdapters.View_Books_By_YearTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet2TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet2TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3DataSet2,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet2TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3DataSet2,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet2TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3DataSet2,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet2TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet2TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3DataSet2)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet2TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet2TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet3">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet3.ViewBooksPerAuthorDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet3.ViewBooksPerAuthorRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet3.ViewBooksPerAuthorRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet3TableAdapters.ViewBooksPerAuthorTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet3TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet3TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3DataSet3,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet3TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3DataSet3,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet3TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3DataSet3,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet3TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet3TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3DataSet3)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet3TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet3TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet4">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet4.View_ReaderBookCountDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet4.View_ReaderBookCountRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet4.View_ReaderBookCountRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet4TableAdapters.View_ReaderBookCountTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet4TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet4TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3DataSet4,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet4TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3DataSet4,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet4TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3DataSet4,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet4TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet4TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3DataSet4)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet4TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet4TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet5">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet5.View_Books_DetailsDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet5.View_Books_DetailsRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet5.View_Books_DetailsRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet5TableAdapters.View_Books_DetailsTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet5TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet5TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3DataSet5,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet5TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3DataSet5,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet5TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3DataSet5,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet5TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet5TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3DataSet5)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet5TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet5TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet6">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet6.View_AvgPriceByGenreDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet6.View_AvgPriceByGenreRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet6.View_AvgPriceByGenreRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet6TableAdapters.View_AvgPriceByGenreTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet6TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet6TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3DataSet6,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet6TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3DataSet6,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet6TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3DataSet6,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet6TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet6TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3DataSet6)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet6TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet6TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet7">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet7.View_Books_DetailsDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet7.View_Books_DetailsRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet7.View_Books_DetailsRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet7TableAdapters.View_Books_DetailsTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet7TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet7TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3DataSet7,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet7TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3DataSet7,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet7TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3DataSet7,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet7TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3DataSet7TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3DataSet7)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet7TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3DataSet7TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loans_r_2">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loans_r_2.View_OrderItems_Details_EnDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loans_r_2.View_OrderItems_Details_EnRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loans_r_2.View_OrderItems_Details_EnRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loans_r_2TableAdapters.View_OrderItems_Details_EnTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loans_r_2TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Loans_r_2TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3Loans_r_2,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Loans_r_2TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3Loans_r_2,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Loans_r_2TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3Loans_r_2,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Loans_r_2TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Loans_r_2TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3Loans_r_2)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loans_r_2TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loans_r_2TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loan_1">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loan_1.View_BookLoanStatsDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loan_1.View_BookLoanStatsRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loan_1.View_BookLoanStatsRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loan_1TableAdapters.View_BookLoanStatsTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loan_1TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Loan_1TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3Loan_1,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Loan_1TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3Loan_1,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Loan_1TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3Loan_1,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Loan_1TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Loan_1TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3Loan_1)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loan_1TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Loan_1TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Publishers_2">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Publishers_2.View_BookCountByPublisherDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Publishers_2.View_BookCountByPublisherRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Publishers_2.View_BookCountByPublisherRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Publishers_2TableAdapters.View_BookCountByPublisherTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Publishers_2TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Publishers_2TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3Publishers_2,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Publishers_2TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3Publishers_2,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Publishers_2TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3Publishers_2,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Publishers_2TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Publishers_2TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3Publishers_2)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Publishers_2TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Publishers_2TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_1">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_1.View_ReaderLoanStatsDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_1.View_ReaderLoanStatsRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_1.View_ReaderLoanStatsRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_1TableAdapters.View_ReaderLoanStatsTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_1TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_1TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3Reader_1,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_1TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3Reader_1,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_1TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3Reader_1,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_1TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_1TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3Reader_1)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_1TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_1TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_2">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_2.Readers_ViewDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_2.Readers_ViewRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_2.Readers_ViewRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_2TableAdapters.Readers_ViewTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_2TableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_2TableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3Reader_2,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_2TableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3Reader_2,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_2TableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3Reader_2,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_2TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_2TableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3Reader_2)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_2TableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_2TableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_view_count">
+             <summary>
+            Represents a strongly typed in-memory cache of data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_view_count.View_ReaderBookCountDataTable">
+             <summary>
+            Represents the strongly named DataTable class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_view_count.View_ReaderBookCountRow">
+             <summary>
+            Represents strongly named DataRow class.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_view_count.View_ReaderBookCountRowChangeEvent">
+             <summary>
+            Row event argument class
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_view_countTableAdapters.View_ReaderBookCountTableAdapter">
+             <summary>
+            Represents the connection and commands used to retrieve and save data.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_view_countTableAdapters.TableAdapterManager">
+             <summary>
+            TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_view_countTableAdapters.TableAdapterManager.UpdateUpdatedRows(bd_1.INDIVIDUAL_3Reader_view_count,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Update rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_view_countTableAdapters.TableAdapterManager.UpdateInsertedRows(bd_1.INDIVIDUAL_3Reader_view_count,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Insert rows in top-down order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_view_countTableAdapters.TableAdapterManager.UpdateDeletedRows(bd_1.INDIVIDUAL_3Reader_view_count,System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Delete rows in bottom-up order.
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_view_countTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+             <summary>
+            Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+            </summary>
+        </member>
+        <member name="M:bd_1.INDIVIDUAL_3Reader_view_countTableAdapters.TableAdapterManager.UpdateAll(bd_1.INDIVIDUAL_3Reader_view_count)">
+             <summary>
+            Update all changes to the dataset.
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_view_countTableAdapters.TableAdapterManager.UpdateOrderOption">
+             <summary>
+            Update Order Option
+            </summary>
+        </member>
+        <member name="T:bd_1.INDIVIDUAL_3Reader_view_countTableAdapters.TableAdapterManager.SelfReferenceComparer">
+             <summary>
+            Used to sort self-referenced table's rows
+            </summary>
+        </member>
+        <member name="F:bd_1.Loans.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Loans.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Loans.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Login.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Login.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Login.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Main.components">
+            <summary>
+            Обязательная переменная конструктора.
+            </summary>
+        </member>
+        <member name="M:bd_1.Main.Dispose(System.Boolean)">
+            <summary>
+            Освободить все используемые ресурсы.
+            </summary>
+            <param name="disposing">истинно, если управляемый ресурс должен быть удален; иначе ложно.</param>
+        </member>
+        <member name="M:bd_1.Main.InitializeComponent">
+            <summary>
+            Требуемый метод для поддержки конструктора — не изменяйте 
+            содержимое этого метода с помощью редактора кода.
+            </summary>
+        </member>
+        <member name="F:bd_1.Form_bookAdd.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Form_bookAdd.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Form_bookAdd.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Form_Books.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Form_Books.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Form_Books.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="M:bd_1.Program.Main">
+            <summary>
+            Главная точка входа для приложения.
+            </summary>
+        </member>
+        <member name="F:bd_1.Publisher_Form.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Publisher_Form.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Publisher_Form.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Publisher_report.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Publisher_report.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Publisher_report.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Publisher_static.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Publisher_static.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Publisher_static.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.reader.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.reader.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.reader.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Reader_Report.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Reader_Report.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Reader_Report.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Reports.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Reports.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Reports.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Report_loans.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Report_loans.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Report_loans.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Settings.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Settings.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Settings.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Statistics_Author.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Statistics_Author.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Statistics_Author.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Statistics_Books.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Statistics_Books.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Statistics_Books.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Statistics_loan.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Statistics_loan.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Statistics_loan.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.Statistics_Reader.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.Statistics_Reader.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.Statistics_Reader.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="F:bd_1.View_Book.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:bd_1.View_Book.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:bd_1.View_Book.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+        <member name="T:bd_1.Properties.Resources">
+            <summary>
+              Класс ресурса со строгой типизацией для поиска локализованных строк и т.д.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.ResourceManager">
+            <summary>
+              Возвращает кэшированный экземпляр ResourceManager, использованный этим классом.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.Culture">
+            <summary>
+              Перезаписывает свойство CurrentUICulture текущего потока для всех
+              обращений к ресурсу с помощью этого класса ресурса со строгой типизацией.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources._7ad2952b_68f3_41cc_9dc0_ac2c164d3938">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.add_1">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.add_11">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.add_book">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.adds">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.book_com">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.books">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.books_label">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.books1">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.delete">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.edit">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.edit1">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.font">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.label">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.loans">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.orders">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.p_35">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.picker">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.picker_1">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.pngwing_com">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.pngwing_com__2_">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.reader">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.reder1_com">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.report">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.repot">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.rollaback">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.statistics">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.statistics1">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.theme">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.автор">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.автор1">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="P:bd_1.Properties.Resources.автор2">
+            <summary>
+              Поиск локализованного ресурса типа System.Drawing.Bitmap.
+            </summary>
+        </member>
+        <member name="T:SqlServerTypes.Utilities">
+            <summary>
+            Utility methods related to CLR Types for SQL Server 
+            </summary>
+        </member>
+        <member name="M:SqlServerTypes.Utilities.LoadNativeAssemblies(System.String)">
+            <summary>
+            Loads the required native assemblies for the current architecture (x86 or x64)
+            </summary>
+            <param name="rootApplicationPath">
+            Root path of the current application. Use Server.MapPath(".") for ASP.NET applications
+            and AppDomain.CurrentDomain.BaseDirectory for desktop applications.
+            </param>
+        </member>
+    </members>
+</doc>

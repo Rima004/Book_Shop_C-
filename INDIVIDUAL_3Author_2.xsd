@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="INDIVIDUAL_3Author_2" targetNamespace="http://tempuri.org/INDIVIDUAL_3Author_2.xsd" xmlns:mstns="http://tempuri.org/INDIVIDUAL_3Author_2.xsd" xmlns="http://tempuri.org/INDIVIDUAL_3Author_2.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="INDIVIDUAL_3ConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="INDIVIDUAL_3ConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.bd_1.Properties.Settings.GlobalReference.Default.INDIVIDUAL_3ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="View_AuthorInfoTableAdapter" GeneratorDataComponentClassName="View_AuthorInfoTableAdapter" Name="View_AuthorInfo" UserDataComponentName="View_AuthorInfoTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="INDIVIDUAL_3ConnectionString (Settings)" DbObjectName="INDIVIDUAL_3.dbo.View_AuthorInfo" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT LastName, FirstName, Initials FROM dbo.View_AuthorInfo</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="LastName" DataSetColumn="LastName" />
+              <Mapping SourceColumn="FirstName" DataSetColumn="FirstName" />
+              <Mapping SourceColumn="Initials" DataSetColumn="Initials" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="INDIVIDUAL_3Author_2" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_UserDSName="INDIVIDUAL_3Author_2" msprop:Generator_DataSetName="INDIVIDUAL_3Author_2">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="View_AuthorInfo" msprop:Generator_RowEvHandlerName="View_AuthorInfoRowChangeEventHandler" msprop:Generator_RowDeletedName="View_AuthorInfoRowDeleted" msprop:Generator_RowDeletingName="View_AuthorInfoRowDeleting" msprop:Generator_RowEvArgName="View_AuthorInfoRowChangeEvent" msprop:Generator_TablePropName="View_AuthorInfo" msprop:Generator_RowChangedName="View_AuthorInfoRowChanged" msprop:Generator_RowChangingName="View_AuthorInfoRowChanging" msprop:Generator_TableClassName="View_AuthorInfoDataTable" msprop:Generator_RowClassName="View_AuthorInfoRow" msprop:Generator_TableVarName="tableView_AuthorInfo" msprop:Generator_UserTableName="View_AuthorInfo">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="LastName" msprop:Generator_ColumnPropNameInRow="LastName" msprop:Generator_ColumnPropNameInTable="LastNameColumn" msprop:Generator_ColumnVarNameInTable="columnLastName" msprop:Generator_UserColumnName="LastName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FirstName" msprop:Generator_ColumnPropNameInRow="FirstName" msprop:Generator_ColumnPropNameInTable="FirstNameColumn" msprop:Generator_ColumnVarNameInTable="columnFirstName" msprop:Generator_UserColumnName="FirstName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Initials" msprop:Generator_ColumnPropNameInRow="Initials" msprop:Generator_ColumnPropNameInTable="InitialsColumn" msprop:Generator_ColumnVarNameInTable="columnInitials" msprop:Generator_UserColumnName="Initials" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

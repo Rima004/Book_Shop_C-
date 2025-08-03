@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="INDIVIDUAL_3Loans_r_2" targetNamespace="http://tempuri.org/INDIVIDUAL_3Loans_r_2.xsd" xmlns:mstns="http://tempuri.org/INDIVIDUAL_3Loans_r_2.xsd" xmlns="http://tempuri.org/INDIVIDUAL_3Loans_r_2.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="INDIVIDUAL_3ConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="INDIVIDUAL_3ConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.bd_1.Properties.Settings.GlobalReference.Default.INDIVIDUAL_3ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="View_OrderItems_Details_EnTableAdapter" GeneratorDataComponentClassName="View_OrderItems_Details_EnTableAdapter" Name="View_OrderItems_Details_En" UserDataComponentName="View_OrderItems_Details_EnTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="INDIVIDUAL_3ConnectionString (Settings)" DbObjectName="INDIVIDUAL_3.dbo.View_OrderItems_Details_En" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT ReaderFullName, BookTitle, OrderDate, ReturnStatus FROM dbo.View_OrderItems_Details_En</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="ReaderFullName" DataSetColumn="ReaderFullName" />
+              <Mapping SourceColumn="BookTitle" DataSetColumn="BookTitle" />
+              <Mapping SourceColumn="OrderDate" DataSetColumn="OrderDate" />
+              <Mapping SourceColumn="ReturnStatus" DataSetColumn="ReturnStatus" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="INDIVIDUAL_3Loans_r_2" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_UserDSName="INDIVIDUAL_3Loans_r_2" msprop:Generator_DataSetName="INDIVIDUAL_3Loans_r_2">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="View_OrderItems_Details_En" msprop:Generator_RowEvHandlerName="View_OrderItems_Details_EnRowChangeEventHandler" msprop:Generator_RowDeletedName="View_OrderItems_Details_EnRowDeleted" msprop:Generator_RowDeletingName="View_OrderItems_Details_EnRowDeleting" msprop:Generator_RowEvArgName="View_OrderItems_Details_EnRowChangeEvent" msprop:Generator_TablePropName="View_OrderItems_Details_En" msprop:Generator_RowChangedName="View_OrderItems_Details_EnRowChanged" msprop:Generator_RowChangingName="View_OrderItems_Details_EnRowChanging" msprop:Generator_TableClassName="View_OrderItems_Details_EnDataTable" msprop:Generator_RowClassName="View_OrderItems_Details_EnRow" msprop:Generator_TableVarName="tableView_OrderItems_Details_En" msprop:Generator_UserTableName="View_OrderItems_Details_En">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ReaderFullName" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="ReaderFullName" msprop:Generator_ColumnPropNameInTable="ReaderFullNameColumn" msprop:Generator_ColumnVarNameInTable="columnReaderFullName" msprop:Generator_UserColumnName="ReaderFullName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="152" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BookTitle" msprop:Generator_ColumnPropNameInRow="BookTitle" msprop:Generator_ColumnPropNameInTable="BookTitleColumn" msprop:Generator_ColumnVarNameInTable="columnBookTitle" msprop:Generator_UserColumnName="BookTitle" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="150" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="OrderDate" msprop:Generator_ColumnPropNameInRow="OrderDate" msprop:Generator_ColumnPropNameInTable="OrderDateColumn" msprop:Generator_ColumnVarNameInTable="columnOrderDate" msprop:Generator_UserColumnName="OrderDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="ReturnStatus" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="ReturnStatus" msprop:Generator_ColumnPropNameInTable="ReturnStatusColumn" msprop:Generator_ColumnVarNameInTable="columnReturnStatus" msprop:Generator_UserColumnName="ReturnStatus" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="8" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

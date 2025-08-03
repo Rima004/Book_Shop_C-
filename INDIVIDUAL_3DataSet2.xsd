@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="INDIVIDUAL_3DataSet2" targetNamespace="http://tempuri.org/INDIVIDUAL_3DataSet2.xsd" xmlns:mstns="http://tempuri.org/INDIVIDUAL_3DataSet2.xsd" xmlns="http://tempuri.org/INDIVIDUAL_3DataSet2.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="INDIVIDUAL_3ConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="INDIVIDUAL_3ConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.bd_1.Properties.Settings.GlobalReference.Default.INDIVIDUAL_3ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="View_Books_By_YearTableAdapter" GeneratorDataComponentClassName="View_Books_By_YearTableAdapter" Name="View_Books_By_Year" UserDataComponentName="View_Books_By_YearTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="INDIVIDUAL_3ConnectionString (Settings)" DbObjectName="INDIVIDUAL_3.dbo.View_Books_By_Year" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT PublicationYear, BookCount FROM dbo.View_Books_By_Year</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="PublicationYear" DataSetColumn="PublicationYear" />
+              <Mapping SourceColumn="BookCount" DataSetColumn="BookCount" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="INDIVIDUAL_3DataSet2" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_UserDSName="INDIVIDUAL_3DataSet2" msprop:Generator_DataSetName="INDIVIDUAL_3DataSet2">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="View_Books_By_Year" msprop:Generator_RowEvHandlerName="View_Books_By_YearRowChangeEventHandler" msprop:Generator_RowDeletedName="View_Books_By_YearRowDeleted" msprop:Generator_RowDeletingName="View_Books_By_YearRowDeleting" msprop:Generator_RowEvArgName="View_Books_By_YearRowChangeEvent" msprop:Generator_TablePropName="View_Books_By_Year" msprop:Generator_RowChangedName="View_Books_By_YearRowChanged" msprop:Generator_RowChangingName="View_Books_By_YearRowChanging" msprop:Generator_TableClassName="View_Books_By_YearDataTable" msprop:Generator_RowClassName="View_Books_By_YearRow" msprop:Generator_TableVarName="tableView_Books_By_Year" msprop:Generator_UserTableName="View_Books_By_Year">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="PublicationYear" msprop:Generator_ColumnPropNameInRow="PublicationYear" msprop:Generator_ColumnPropNameInTable="PublicationYearColumn" msprop:Generator_ColumnVarNameInTable="columnPublicationYear" msprop:Generator_UserColumnName="PublicationYear" type="xs:int" minOccurs="0" />
+              <xs:element name="BookCount" msprop:Generator_ColumnPropNameInRow="BookCount" msprop:Generator_ColumnPropNameInTable="BookCountColumn" msprop:Generator_ColumnVarNameInTable="columnBookCount" msprop:Generator_UserColumnName="BookCount" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
